@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloco de Notas Avançado</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    
+    <fieldset>
+        <center><img src="logo.png"></center>
+        <br>
+        <center><h1>Bloco de Notas Avançado</h1>
+        <p>Suas anotações salvas automaticamente. 
+        A "Anotação Permanente" fica salva para sempre e o "Rascunho" apenas nesta sessão.</p></center>
+        <br><br>
+        <h1>Anotações Permanentes (salva no localStorage)</h1>
+        <textarea id="permanente"></textarea>
+        <button id="limpar-permanente">Limpar</button>
+        <div id="contador"><span id="contador-permanente">0 caracteres</span></div>
+        <h1>Rascunho da Sessão (salva no sessionStorage)</h1>
+        <textarea id="rascunho"></textarea>
+        <button id="limpar-rascunho">Limpar</button>
+
+
+    </fieldset>
+    <button id="exportar">Exportar Anotação Permanente</button>
+    <script src="script.js"></script>
+</body>
+</html>
